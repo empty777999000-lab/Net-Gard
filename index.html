@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetGuard - Premium IP Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mesh-bg"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-shield-halved"></i> <span>NetGuard</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-top" onclick="window.location.href='#pricing'">Get IP Now</button>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">✨ Official Reseller 2026</div>
+            <h1>Premium <span class="text-gradient">Residential IP</span> & VPS Network</h1>
+            <p>Secure, clean, and non-blacklisted IPs optimized for Surveys, Dating & CPA Marketing. Access 190+ Countries instantly.</p>
+            
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="window.location.href='#pricing'">View Pricing</button>
+                <button class="btn-outline" onclick="window.location.href='#features'">Why Choose Us?</button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat"><b>1.2M+</b><p>Active Users</p></div>
+                <div class="stat"><b>190+</b><p>Countries</p></div>
+                <div class="stat"><b>99.9%</b><p>Uptime</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Premium Features</h2>
+                <p>Why professionals choose our infrastructure for survey & CPA.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feat-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>ISP Grade Connection</h3>
+                    <p>Real residential connections from AT&T, Verizon, and Comcast. No datacenter detection.</p>
+                </div>
+                <div class="feat-card">
+                    <i class="fas fa-user-secret"></i>
+                    <h3>100% Anonymity</h3>
+                    <p>Your digital fingerprint is completely hidden. Passes Pixelscan and IPQualityScore.</p>
+                </div>
+                <div class="feat-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Ultra Low Latency</h3>
+                    <p>Optimized routing ensures your pages load instantly. Best for flash surveys.</p>
+                </div>
+                <div class="feat-card">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3>Instant Replacement</h3>
+                    <p>If an IP dies or gets blacklisted, we replace it instantly within the validity period.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Flexible Pricing Plans</h2>
+                <p>We accept 
+                    <img src="https://cryptologos.cc/logos/tether-tether-logo.png?v=029" class="tiny-logo"> USDT & 
+                    <img src="https://cryptologos.cc/logos/usd-coin-usdc-logo.png?v=029" class="tiny-logo"> USDC
+                </p>
+            </div>
+            <div class="grid" id="product-list">
+                </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>NetGuard</h2>
+                <p>The #1 trusted IP provider for Survey Junkie, Swagbucks & CPA Networks.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> support@netguard.com</li>
+                    <li><i class="fas fa-clock"></i> 24/7 Live Support</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NetGuard Global. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="paymentModal" class="modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3><i class="fas fa-wallet"></i> Secure Checkout</h3>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            
+            <div class="modal-body">
+                <div class="order-info">
+                    <p>Plan: <b id="m-title">...</b></p>
+                    <p>Total: <b id="m-price" class="text-gradient">...</b></p>
+                </div>
+
+                <div class="currency-selector">
+                    <label>Select Payment Method:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="pay-usdt" name="currency" value="USDT" checked onchange="updateCurrency()">
+                        <label for="pay-usdt" class="radio-label">
+                            <img src="https://cryptologos.cc/logos/tether-tether-logo.png?v=029" class="crypto-icon"> USDT (BEP20)
+                        </label>
+
+                        <input type="radio" id="pay-usdc" name="currency" value="USDC" onchange="updateCurrency()">
+                        <label for="pay-usdc" class="radio-label">
+                            <img src="https://cryptologos.cc/logos/usd-coin-usdc-logo.png?v=029" class="crypto-icon"> USDC (BEP20)
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="pay-box">
+                    <label id="wallet-label">Deposit Address (BEP20)</label>
+                    <div class="copy-field">
+                        <input type="text" id="wallet-addr" readonly>
+                        <button onclick="copyAddr()"><i class="far fa-copy"></i> Copy</button>
+                    </div>
+                    <small style="color:#e11d48; font-size:0.8rem; font-weight:600;"><i class="fas fa-exclamation-circle"></i> Send only BEP20 Network funds.</small>
+                </div>
+
+                <form id="orderForm" onsubmit="handleOrder(event)">
+                    
+                    <div class="input-group">
+                        <label>Select Country</label>
+                        <select id="u-country" required>
+                            <option value="USA">🇺🇸 United States (USA)</option>
+                            <option value="UK">🇬🇧 United Kingdom (UK)</option>
+                            <option value="Canada">🇨🇦 Canada</option>
+                            <option value="Germany">🇩🇪 Germany</option>
+                            <option value="France">🇫🇷 France</option>
+                            <option value="Italy">🇮🇹 Italy</option>
+                            <option value="Spain">🇪🇸 Spain</option>
+                            <option value="Netherlands">🇳🇱 Netherlands</option>
+                            <option value="Australia">🇦🇺 Australia</option>
+                            <option value="Switzerland">🇨🇭 Switzerland</option>
+                            <option value="Any">🌍 Any / Mixed</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="email" id="u-email" placeholder="Your Delivery Email" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="u-trx" placeholder="Transaction Hash (TrxID)" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit" id="submitBtn">Submit Order</button>
+                </form>
+                
+                <div id="successMsg" class="success-msg">
+                    <div class="success-icon-box"><i class="fas fa-check"></i></div>
+                    <h4>Payment Submitted!</h4>
+                    <p>We have received your TrxID.</p>
+                    <p style="font-size:0.9rem; color:#64748b; margin-top:5px;">Your IP will be delivered to your email within <b>15-30 minutes</b> after blockchain verification.</p>
+                    <button onclick="closeModal()" class="btn-outline" style="margin-top:20px; width:100%">Close Window</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
